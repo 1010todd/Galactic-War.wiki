@@ -29,7 +29,7 @@ List of Aliens
 14. Qoro
 15. Rakgonnera
 16. Revos
-17. Taroun[Planned]
+17. Taroun
 18. Ultaka
 19. Wallagi
 20. Zis Human
@@ -52,7 +52,7 @@ List of Fraction with their (suppose to be)tier
 15. Rakgonnera [T3-4?]
 16. Resmakia [T1-1.5]
 17. Revos [T4?]
-18. Taroun[Planned][T4]
+18. Taroun[T4]
 19. Ultaka [T4++]
 20. Wallagi [T3-4]
 21. Zis [T4]
