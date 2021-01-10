@@ -5,7 +5,7 @@ What this mod adds: 100+ of ships, 150+ outfits, and 16 new alien races.
 
 ###############################################
 
-**This wiki is currently underconstruction**
+**This wiki is currently under-construction**
 
 ###############################################
 
@@ -16,12 +16,12 @@ List of Aliens
 1. Aumar
 2. Dels
 3. Donko
-4. Erader[Planned]
+4. Erader[WiP]
 5. Erm
 6. Geeva
 7. Ignaggen
 8. Juvellen
-9. Koman[Extinct]
+9. Koman[WiP]
 10. Krinek[Planned]
 11. Kroom
 12. Maroheth
@@ -32,19 +32,19 @@ List of Aliens
 17. Taroun
 18. Ultaka
 19. Wallagi
-20. Zis Human
+20. Zis
 
 List of Fraction with their (suppose to be)tier
-1. Aumar [T0] (will become T1 during the storyline)
+1. Aumar [T0]
 2. Dels [T1]
-3. Donko [T3.2]
-4. Erader[Planned][T1]
-5. Erm [T4+]
-6. Geeva [T1.2] (will become T2 during the storyline)
+3. Donko [T2.8]
+4. Erader[WiP][T1]
+5. Erm [T3-4]
+6. Geeva [T1.2]
 7. Ignaggen [T1.1]
-8. Koman[Extinct][T2]
+8. Koman[WiP][T2]
 9. Krinek[Planned][T2]
-10. Kroom Kakaima [T1] (will become T1.5 during the storyline)
+10. Kroom Kakaima [T1]
 11. Kroom Kanai [T1]
 12. Qanse [T2?]
 13. Qoro(North) [T2]
@@ -53,9 +53,9 @@ List of Fraction with their (suppose to be)tier
 16. Resmakia [T1-1.5]
 17. Revos [T4?]
 18. Taroun[T4]
-19. Ultaka [T4++]
+19. Ultaka [T3-???]
 20. Wallagi [T3-4]
-21. Zis [T4]
+21. Zis [T4-5]
 
 
 
