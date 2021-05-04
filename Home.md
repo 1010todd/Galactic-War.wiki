@@ -13,49 +13,58 @@ What this mod adds: 100+ of ships, 150+ outfits, and 16 new alien races.
 
 ## Aliens and Fractions #
 List of Aliens
-1. Aumar
-2. Dels
-3. Donko
-4. Erader[WiP]
-5. Erm
-6. Geeva
-7. Ignaggen
-8. Juvellen
-9. Koman[WiP]
-10. Krinek[Planned]
-11. Kroom
-12. Maroheth
-13. Qanse
-14. Qoro
-15. Rakgonnera
-16. Revos
-17. Taroun
-18. Ultaka
-19. Wallagi
-20. Zis
+* Aumar
+* Dels
+* Donko
+* Erader[WiP]
+* Erm
+* Geeva
+* Ignaggen
+* Juvellen
+* Koman[WiP]
+* Krinek[Planned]
+* Kroom
+* Maroheth
+* Nuru
+* Qanse
+* Qoro
+* Revos
+* Taroun
+* Tehru
+* Ultaka
+* Vareen
+* Wallagi
+* Zis
+* Zorcn
 
-List of Fraction with their (suppose to be)tier
-1. Aumar [T0]
-2. Dels [T1]
-3. Donko [T2.8]
-4. Erader[WiP][T1]
-5. Erm [T3-4]
-6. Geeva [T1.2]
-7. Ignaggen [T1.1]
-8. Koman[WiP][T2]
-9. Krinek[Planned][T2]
-10. Kroom Kakaima [T1]
-11. Kroom Kanai [T1]
-12. Qanse [T2?]
-13. Qoro(North) [T2]
-14. Qoro(East) [T2]
-15. Rakgonnera [T3-4?]
-16. Resmakia [T1-1.5]
-17. Revos [T4?]
-18. Taroun[T4]
-19. Ultaka [T3-???]
-20. Wallagi [T3-4]
-21. Zis [T4-5]
+
+List of Fraction with their (suppose to be) combat tier
+* Aumar [T0]
+* Dels [T1]
+* Dels Kaote
+* Dels Ulfure
+* Donko [T2.8]
+* Erader[WiP][T1]
+* Erm [T3-4]
+* Geeva [T1.2-2]
+* Ignaggen [T1.1-1.5]
+* Koman[WiP][T2]
+* Krinek[Planned][T2]
+* Kroom Kakaima [T1]
+* Kroom Kanai [T1]
+* Qanse [T2?]
+* Qoro(North) [T2]
+* Qoro(East) [T1.8-2]
+* Resmakia [T1-1.5]
+* Revos [T4?]
+* Taroun[T4]
+* Tehru Miitr
+* Tehru Insker
+* Ultaka [T3-???]
+* Vareen
+* Wallagi [T3-4]
+* Zis [T4-5]
+* Zorcn [T~1]
 
 
 
