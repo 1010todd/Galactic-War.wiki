@@ -41,14 +41,17 @@ List of Aliens
 List of Fraction with their (suppose to be) combat tier
 * Aumar [T0]
 * Dels [T1]
-* Dels Kaote
-* Dels Ulfure
+* -Dels Kaote
+* -Dels Dardornai
+* -Dels Ulfure
 * Donko [T2.8]
-* Erader[WiP][T1]
+* Erader[T1]
+* -Darua
+* -Makerurader
 * Erm [T3-4]
 * Geeva [T1.2-2]
 * Ignaggen [T1.1-1.5]
-* Koman[WiP][T2]
+* Kumakk[T2]
 * Krinek[Planned][T2]
 * Kroom Kakaima [T1]
 * Kroom Kanai [T1]
@@ -56,14 +59,14 @@ List of Fraction with their (suppose to be) combat tier
 * Qoro(North) [T2]
 * Qoro(East) [T1.8-2]
 * Resmakia [T1-1.5]
-* Revos [T4?]
-* Taroun[T4]
-* Tehru Miitr
-* Tehru Insker
+* Revos [T4]
+* Taroun[T5-6]
+* Tehru Miitr [T2]
+* Tehru Insker [T2]
 * Ultaka [T3-???]
 * Vareen
 * Wallagi [T3-4]
-* Zis [T4-5]
+* Zis [T3-6]
 * Zorcn [T~1]
 
 
