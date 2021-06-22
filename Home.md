@@ -21,7 +21,7 @@ List of Aliens
 * Geeva
 * Ignaggen
 * Juvellen
-* Koman[WiP]
+* Kumakk[WiP]
 * Krinek[Planned]
 * Kroom
 * Maroheth
