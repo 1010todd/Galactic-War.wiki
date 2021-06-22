@@ -1,7 +1,15 @@
 ### Sub-Fractions:
 -Dels (Merchants)
--Dels Kaote (Large Government 1)
--Dels Dardornai (Large Government 2)
+
+-Dels Kaote (Government 1, main gov)
+
+Full local name: Prada Kaote. Enforce laws and provide security in the main sector of the Dels space, Headquartered in Vobeelee, Dels home planet. While currently the Dels do not face much piracy as human they are very well aware of the existence of hostile alien that is probably more advanced than themselves.   
+
+-Dels Dardornai (Government 2)
+
+Full local name: Dardornai Kar Meda. On neutral/friendly-ish terms with Kaote. Dardornai is a group of inhabited systems north-east of Dels space bordering the Eraders and the hostile Kroom Kakaima. They stems from very early colony fleets seeking habitable planets far away from their home planet.  
+
 -Dels Ufulre (Small Government, Hostile)
+
 
 ### Race Details
