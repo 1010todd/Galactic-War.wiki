@@ -16,3 +16,5 @@ Current list of planned secondary campaign is:
 
 The main campaign will start after or in the middle of secondary campaign with invasion of the Ultaka being the main driver of the campaign. 
 Ideally the player should know a Tier 3+ fraction well enough to buy their ships by the time invasion start, if not the campaign might be too difficult as the primary enemy will be using Tier 3 ships and even stronger weapons. With the current rough plan player might see a very rapid advancement between the more advanced fractions of the galaxy and the invader as there will be an arms race between them.
+
+To lower the gap between the secondary campaign and the main campaign, the secondary campaign might be split into two stage to involve more advanced race and allow the player to access better techs.
