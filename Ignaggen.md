@@ -1,0 +1,5 @@
+Ignaggen are one of the older T1 race of the north-west sector of the galaxy. Ignaggen society are split into caste-like system for various profession. An Ignaggen individual will be extremely focused on what they do and enjoy improving their craft, most Ignaggen will have a small area of expertise which they'll dedicate their life to it. If you trace the lineage of an Ignaggen, you'll find that they will likely have similar profession or even the same as their predecessor. For some reason, internal conflict between each other are almost unheard of. 
+
+Ignaggen technologies may look crude from the outside but require no less precision than any other technologies. Ignaggen technologies is basically magic to Dels and Erader. 
+
+Ignaggen were known to be extremely slow and cautious when exploring unknown territory. For this reason they never reached the Dels home world despite having the technology to for several centuries. 
