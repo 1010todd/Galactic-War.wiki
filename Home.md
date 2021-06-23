@@ -25,7 +25,7 @@ List of Aliens
 * Krinek[Planned]
 * [Kroom](https://github.com/1010todd/Galactic-War/wiki/Kroom)
 * Maroheth
-* Nuru
+* [Nuru](https://github.com/1010todd/Galactic-War/wiki/Nuru)
 * Qanse
 * Qoro
 * Revos
