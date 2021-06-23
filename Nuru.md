@@ -1,0 +1,7 @@
+Nuru is the youngest highly advanced race. They are extremely peaceful and never once see a fight in their history until they met another spacefaring race, the Zorcn. 
+
+### Technology
+The materials that makes up the shell of Nuru ships have special properties that allows it to partially harvest energy from stars as well as use those power to damage and heat up objects. While Nuru ships appears to be unarmed, they can still utilize the special properties of their ship to defend themselves. Nuru ship moved by manipulating the very space around it self allowing it to move in any direction as well as working as FTL drive.
+
+### Appearance
+The Nuru themselves have smooth glossy white bottle-shaped body (somewhat similar to blowing pins) with no legs and concealed arms. They move by hovering above the ground. Nuru symmetrical in three sides around their body, with 3 white-globular eyes with hexagonal texture surrounding their head each facing in different direction. Their arms are placed vertically along each side of their body, normally concealed seamlessly on their body, it can open from either end when required(either top most or bottom most part of the arm can act as the joint). Each arm is prehensile and can be split into smaller arms if required(SW General Grevious kind of splitting.). Nuru do not eat out through their life but are instead born with a "power core" the gives them energy and keep them alive and die when it ran out of energy.
