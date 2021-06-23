@@ -13,17 +13,17 @@ What this mod adds: 100+ of ships, 150+ outfits, and 16 new alien races.
 
 ## Aliens and Fractions #
 List of Aliens
-* Aumar
-* Dels
-* Donko
-* Erader[WiP]
+* [Aumar](https://github.com/1010todd/Galactic-War/wiki/Aumar)
+* [Dels](https://github.com/1010todd/Galactic-War/wiki/Dels)
+* [Donko](https://github.com/1010todd/Galactic-War/wiki/Donko)
+* [Erader](https://github.com/1010todd/Galactic-War/wiki/Erader)[WiP]
 * Erm
-* Geeva
-* Ignaggen
+* [Geeva](https://github.com/1010todd/Galactic-War/wiki/Geeva)
+* [Ignaggen](https://github.com/1010todd/Galactic-War/wiki/Ignaggen)
 * Juvellen
 * Kumakk[WiP]
 * Krinek[Planned]
-* Kroom
+* [Kroom](https://github.com/1010todd/Galactic-War/wiki/Kroom)
 * Maroheth
 * Nuru
 * Qanse
