@@ -1,5 +1,9 @@
 Ignaggen are one of the older T1 race of the north-west sector of the galaxy. Ignaggen society are split into caste-like system for various profession. An Ignaggen individual will be extremely focused on what they do and enjoy improving their craft, most Ignaggen will have a small area of expertise which they'll dedicate their life to it. If you trace the lineage of an Ignaggen, you'll find that they will likely have similar profession or even the same as their predecessor. For some reason, internal conflict between each other are almost unheard of. 
 
-Ignaggen technologies may look crude from the outside but require no less precision than any other technologies. Ignaggen technologies is basically magic to Dels and Erader. 
-
 Ignaggen were known to be extremely slow and cautious when exploring unknown territory. For this reason they never reached the Dels home world despite having the technology to for several centuries. 
+
+### Technology
+Ignaggen technologies may look crude from the outside are very durable and require no less precision than any other technologies. Their traditional ships have to be carefully sculpted into shape before being baked in a specialized chamber designed to fit a particular model of ships to achieve final look and properties. The process is very prone to defects. Traditional Ignaggen ships utilize unique crystals grown in labs to act as sensors and with unknown method connected to the main console in the cockpit/bridge the consoles are rather simple with a few indicator lights and buttons as most of the ship is controlled with mind. While it was designed for Ignaggen to use, it is also usable by most other race though experience when accessing may vary. Ignaggen technologies is basically magic to most outsiders.
+
+After contact with Dels and shortly Eraders, Ignaggen learned and adopted new manufacturing techniques that allows them to produce ships faster and less error prone but they are unable to achieve the same level as they do with traditional methods yet.
+
