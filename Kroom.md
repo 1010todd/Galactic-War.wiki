@@ -2,6 +2,15 @@ Kroom are first discovered on the same planet as the Geeva before their spacefli
 
 ### Sub-Fraction
 
-Kroom Kakaima: The original, aggressive Kroom that shoot first and rarely talk. 
+Kroom Kakaima: The original, aggressive Kroom that shoot first and rarely talk(They rarely consider diplomacy). 
 
 Kroom Kanai: A new fraction that rebelled against the Kakaima, these were thought to be more intelligent and more willing to talk. Currently they do not process the manufacturing capability of the Kroom Kakaima to produce high quality warship.
+
+## Technologies
+Kroom Kakaima combat technologies ranges around T1 possibly up to T1.3 . Slightly below average on efficiency but also resistant some effects used by Geeva such as ion and slowing. Kroom life have little luxury and they do not care much about it, most of their "civilian" technologies are aimed towards improving their production of warships and weapons. Tough, unlike their main rival they rarely develop special weapon and will try to take down enemies with brute force. 
+
+Kroom Kanai is mostly similar to Kroom Kakaima except their production quality are usually much lower as they lack of expertise and equipment.
+
+## Society
+Kroom do not have concept of civilian every Kroom are capable and willing to pick up arms and fight, though they do have priorities on their task and thus logistic personnel for example will not actively attempt to fight. Also due to this they do not separate enemy non-combatant and combatant, only enemy and will not hesitate to destroy an enemy hospital, whatever it takes to weakens and defeat their enemy is a fair game.
+
