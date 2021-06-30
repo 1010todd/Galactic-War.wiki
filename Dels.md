@@ -16,3 +16,9 @@ Full local name: Dardornai Kar Meda. On neutral/friendly-ish terms with Kaote. D
 
 ### Technology
 Dels have rather advanced molding and casting technologies as well as other additive manufacturing techniques such as layered material deposition. They tend to have preference for using these techniques rather than subtractive methods such as machining, though, if required they are still capable of doing so.
+
+Examples:
+
+Skue-6/8 Blaster : Similar to human blaster that deals more damage but runs hotter, use more energy, have shorter range, and damage drop off.
+Ukar-3 Blaster: A power hungry blaster that deals more damage, fires in burst.
+Vokkar Gun: Perhaps the most advanced weapon Dels developed, and disrupt target's shield matrix but also your own.
