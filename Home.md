@@ -1,7 +1,7 @@
 # Endless Sky: Galactic War mod wiki #
 This wiki will contain information about this mod fraction lore and technology (and **SPOILERS!**).
 
-What this mod adds: 100+ of ships, 150+ outfits, and 16 new alien races.
+What this mod adds: 100+ of ships, 450+ outfits, and 16 new alien races.
 
 ###############################################
 
@@ -9,65 +9,57 @@ What this mod adds: 100+ of ships, 150+ outfits, and 16 new alien races.
 
 ###############################################
 
+## Using the Plugin #
+To install the plugin, download the code from the main page/release as .zip and extract it in your plugin folder which can be found here:
+* Linux: ~/.local/share/endless-sky/plugins/
+* Windows: C:\Users\yourusername\AppData\Roaming\endless-sky\plugins\
+* Mac OS X: ~/Library/ApplicationSupport/endless-sky/plugins/
 
+To access the galaxy you will need a Jump Drive. Head north and find a pair of system near Sko'karak north(above) of Ka'ch'chrai system in Wanderer space.
 
 ## Aliens and Fractions #
-List of Aliens
+List of Aliens and their Fraction
 * [Aumar](https://github.com/1010todd/Galactic-War/wiki/Aumar)
 * [Dels](https://github.com/1010todd/Galactic-War/wiki/Dels)
+* -Dels Kaote
+* -Dels Dardornai
+* -Dels Ulfulre
 * [Donko](https://github.com/1010todd/Galactic-War/wiki/Donko)
 * [Erader](https://github.com/1010todd/Galactic-War/wiki/Erader)[WiP]
+* -Erader Darua
+* -Erader Kasiva
+* -Erader Mukube
+* -Erader Narpul
+* -Makerurader
 * Erm
 * [Geeva](https://github.com/1010todd/Galactic-War/wiki/Geeva)
 * [Ignaggen](https://github.com/1010todd/Galactic-War/wiki/Ignaggen)
-* Juvellen
-* Kumakk[WiP]
+* Juvellen(Resmakia)
+* [Kumakk](https://github.com/1010todd/Galactic-War/wiki/Kumakk)
 * Krinek[Planned]
 * [Kroom](https://github.com/1010todd/Galactic-War/wiki/Kroom)
-* Maroheth
+* -Kroom Kakaima
+* -Kroom Kanai
+* Maroheth(Resmakia)
 * [Nuru](https://github.com/1010todd/Galactic-War/wiki/Nuru)
 * Qanse
 * Qoro
+* -Makau A Qoro
+* -Qoro Siogal
 * Revos
 * Taroun
 * Tehru
+* -Tehru Insker
+* -Tehru Miitr
 * Ultaka
+* -Ultaka Mega
+* -Ultaka Neurn
+* -Ultaka Lvoris
+* -Ultaka Yulyto
 * Vareen
 * Wallagi
 * Zis
 * Zorcn
-
-
-List of Fraction with their (suppose to be) combat tier
-* Aumar [T0]
-* Dels [T1]
-* -Dels Kaote
-* -Dels Dardornai
-* -Dels Ulfure
-* Donko [T2.8]
-* Erader[T1]
-* -Darua
-* -Makerurader
-* Erm [T3-4]
-* Geeva [T1.2-2]
-* Ignaggen [T1.1-1.5]
-* Kumakk[T2]
-* Krinek[Planned][T2]
-* Kroom Kakaima [T1]
-* Kroom Kanai [T1]
-* Qanse [T2?]
-* Qoro(North) [T2]
-* Qoro(East) [T1.8-2]
-* Resmakia [T1-1.5]
-* Revos [T4]
-* Taroun[T5-6]
-* Tehru Miitr [T2]
-* Tehru Insker [T2]
-* Ultaka [T3-???]
-* Vareen
-* Wallagi [T3-4]
-* Zis [T3-6]
-* Zorcn [T~1]
 
 
 
