@@ -1,0 +1,1 @@
+Wallagi is an engineered race based off Xessian but are different enough and are separated into their own fraction.
