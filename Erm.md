@@ -1,0 +1,1 @@
+Erm is a highly advanced race which inhabits [Galaxy 2]. Currently their space is inaccessible.
