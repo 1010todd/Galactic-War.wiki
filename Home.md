@@ -34,6 +34,7 @@ List of Aliens and their Fraction
 * Erm
 * [Geeva](https://github.com/1010todd/Galactic-War/wiki/Geeva)
 * [Ignaggen](https://github.com/1010todd/Galactic-War/wiki/Ignaggen)
+* Isgeda[WiP]
 * Juvellen(Resmakia)
 * [Kumakk](https://github.com/1010todd/Galactic-War/wiki/Kumakk)
 * Krinek[Planned]
@@ -56,8 +57,10 @@ List of Aliens and their Fraction
 * -Ultaka Neurn
 * -Ultaka Lvoris
 * -Ultaka Yulyto
+* Uoorn[WiP]
 * Vareen
 * Wallagi
+* Xessian[WiP]
 * Zis
 * Zorcn
 
