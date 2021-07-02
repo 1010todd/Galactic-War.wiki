@@ -1,10 +1,16 @@
 Kroom are first discovered on the same planet as the Geeva before their spaceflight. The Kroom reached achieved spaceflight and faster than light shortly after the Geeva discovered it. Kroom despite their seemingly inferior intelligence to most other interstellar races, are always only slightly behind in technology compared to the Geeva. It is only recently when their technology seems to reach a block coincidentally around the same time as they came into contact with Eraders.
 
+Homeworld: Oliga system, Geenav
+
 ### Sub-Fraction
 
 Kroom Kakaima: The original, aggressive Kroom that shoot first and rarely talk(They rarely consider diplomacy). 
 
+Capital: Okrevug system, Vukkagor
+
 Kroom Kanai: A new fraction that rebelled against the Kakaima, these were thought to be more intelligent and more willing to talk. Currently they do not process the manufacturing capability of the Kroom Kakaima to produce high quality warship.
+
+Capital: Ginma system, Nukorgal
 
 ## Technologies
 Kroom Kakaima combat technologies ranges around T1 possibly up to T1.3 . Slightly below average on efficiency but also resistant some effects used by Geeva such as ion and slowing. Kroom life have little luxury and they do not care much about it, most of their "civilian" technologies are aimed towards improving their production of warships and weapons. Tough, unlike their main rival they rarely develop special weapon and will try to take down enemies with brute force. 
