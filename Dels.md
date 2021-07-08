@@ -21,7 +21,7 @@ Capital: Dolmoriwakla system, Dolmorikan
 
 ### Race Details
 
-Bipedal race with tails. (Still not settled on other details.)
+Bipedal race with tail. (Still not settled on other details.)
 
 ### Technology
 Dels have rather advanced molding and casting technologies as well as other additive manufacturing techniques such as layered material deposition. They tend to have preference for using these techniques rather than subtractive methods such as machining, though, if required they are still capable of doing so.
