@@ -1,4 +1,4 @@
-### Sub-Fractions:
+### Sub-factions:
 -Dels (Merchants)
 
 Homeworld: Vobeelee system, Delro
