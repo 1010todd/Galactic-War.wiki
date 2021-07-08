@@ -2,7 +2,7 @@ Kroom are first discovered on the same planet as the Geeva before their spacefli
 
 Homeworld: Oliga system, Geenav
 
-### Sub-Fraction
+### Sub-Faction
 
 Kroom Kakaima: The original, aggressive Kroom that shoot first and rarely talk(They rarely consider diplomacy). 
 
