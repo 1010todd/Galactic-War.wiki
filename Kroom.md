@@ -20,3 +20,4 @@ Kroom Kanai is mostly similar to Kroom Kakaima except their production quality a
 ## Society
 Kroom do not have concept of civilian every Kroom are capable and willing to pick up arms and fight, though they do have priorities on their task and thus logistic personnel for example will not actively attempt to fight. Also due to this they do not separate enemy non-combatant and combatant, only enemy and will not hesitate to destroy an enemy hospital, whatever it takes to weakens and defeat their enemy is a fair game.
 
+Kroom do have a chain of command, for example, each ship will have an individual who commands the entire ship and if one dies, another will automatically assume command. Same goes for their infantry and other units with multiple individual working together. While they clearly have a superior who make plans and control the Kroom force on larger scale, it is still unclear whether were it a group or a single individual.
