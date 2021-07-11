@@ -21,7 +21,11 @@ Capital: Dolmoriwakla system, Dolmorikan
 
 ### Race Details
 
-Bipedal race with tail. (Still not settled on other details.)
+Bipedal race with tail, Dels are somewhat a close relative to marine animals. They have thick tail with small fins at the end which can slightly assist them when swimming. All Dels can swim by instinct though they cannot breath underwater.
+
+### Society
+
+Most of Dels buildings are round-ish with distinct lack of sharp edges and polished or painted to obtain smooth, clean surface without texture. Dels have preference for more vibrant color.
 
 ### Technology
 Dels have rather advanced molding and casting technologies as well as other additive manufacturing techniques such as layered material deposition. They tend to have preference for using these techniques rather than subtractive methods such as machining, though, if required they are still capable of doing so.
