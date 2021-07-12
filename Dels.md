@@ -18,6 +18,8 @@ Capital: Mokugea system, Dokureda
 
 ## Dels Ufulre (Small Government, Hostile)
 
+Full local name: Ufulre Qer.
+
 Capital: Dolmoriwakla system, Dolmorikan
 
 # Race Details
