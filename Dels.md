@@ -22,6 +22,16 @@ Full local name: Ufulre Qer.
 
 Capital: Dolmoriwakla system, Dolmorikan
 
+## Storyline
+
+Currently no storyline exist for Dels.
+
+Planned:
+* Tehru Insker invasion of Dels Kaote space. (Major)
+* Raise of Kroom Kakaima Aggression in Dels Dardornai space.
+* Alien cities of Dualel. (Minor)
+* Ancient Ruins of Qenor. (Minor)
+
 # Race Details
 
 Bipedal race with tail, Dels are somewhat a close relative to marine animals. They have thick tail with small fins at the end which can slightly assist them when swimming. All Dels can swim by instinct though they cannot breath underwater.
