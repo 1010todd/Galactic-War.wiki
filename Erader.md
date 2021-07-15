@@ -1,3 +1,21 @@
+# Race Details
+
+The Erader were the last race in the north-western sector of the galaxy to discover spaceflight. They are split into five factions.
+
+## Appearance
+
+## Society
+
+## Technology
+
+# History
+
+Before the discovery of spaceflight, all the Erader factions were involved in a war on their homeworld. The faction losing the war--who would eventually call themselves the Makerurader--was actually the first to develop spaceflight. They discovered FTL travel soon after that, putting them far beyond the reach of the other factions.
+
+After the war, the alliance of the other factions was dissolved. Each nation raced to reach space and lay claim to the nearby star systems before the others, although unlike the Makerurader, none of them discovered FTL on their own. They continue to assemble and send sub-light colony fleets to other systems for a long time before coming into contact with the Dels and learning hyperdrive tech. The Erader came into contact with Ignaggen south of their space shortly thereafter.
+
+An interesting cultural note is that the Makerurader have always been technologically ahead of the other factions. Due to the geography of their homeworld most Erader factions had very little contact with each other until the Makerurader invented aircraft (and subsequently started a war with everyone else).
+
 # Factions
 
 ## Erader Darua
@@ -16,17 +34,3 @@ Currently no storylines exist for the Erader.
 
 Planned:
 * ?
-
-# Race Details
-
-## Appearance
-
-## Society
-
-## Technology
-
-# History
-
-Erader is the last to discover spaceflight in the north-western sector of the galaxy. Their earliest spaceflight was achieved by a losing fraction of a war though, they deemed it was too late to turn the tide of the war or even if they did it, it may not worth the cost. Very soon after they discovered FTL and disappear into the deep space long before the others, this will become the Makerurader fraction. After the war, the alliance was dissolved and each nation are focused on being the first to reach space, explore, and conquer the space before the other. One by one, each nation assembled and send their sub-light colony fleets to other systems. Most of the Erader were exploring space with sub-light fleets for a while before they came in contact with the Dels and soon learn about hyperdrive. Shortly after equipping their ships with hyperdrive they came into contact with Ignaggen south of their space.
-
-Due to the geography of their homeworld most Erader factions have very little contact with each other until the Makerurader invented aircraft and subsequently started a war with other factions. 
