@@ -6,6 +6,8 @@ The Geeva are a humanoid race from the same planet as the Kroom. Due to the Kroo
 
 ## Technology
 
+Thanks to the Zis, the Geeva are the only low-tier race in the galaxy capable of constructing jump drives.
+
 # Factions
 
 The Geeva are fairly unified due to their relatively small territory and the constant threat of Kroom aggression.
