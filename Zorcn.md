@@ -1,6 +1,6 @@
 # Race Details
 
-The Zorcn are a race living close to Nuru space in the south-central part of [Galaxy 1].
+The Zorcn are a race living close to Nuru space in the south-central part of the galaxy.
 
 ## Society
 
