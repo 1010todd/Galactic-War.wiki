@@ -22,13 +22,13 @@ Full local name: Ufulre Qer.
 
 Capital: Dolmoriwakla system, Dolmorikan
 
-## Storyline
+# Storyline
 
 Currently no storyline exist for Dels.
 
 Planned:
 * Tehru Insker invasion of Dels Kaote space. (Major)
-* Raise of Kroom Kakaima Aggression in Dels Dardornai space.
+* Rise of Kroom Kakaima aggression in Dels Dardornai space.
 * Alien cities of Dualel. (Minor)
 * Ancient Ruins of Qenor. (Minor)
 
