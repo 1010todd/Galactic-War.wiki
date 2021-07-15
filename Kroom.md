@@ -2,7 +2,7 @@
 
 The Kroom come from the same homeworld as the Geeva and have been in competition (and often war) with them for all of recorded history. The Geeva were the first to the stars, with the Kroom following shortly thereafter.
 
-The Kroom seem to have inferior intelligence compared to other interstellar races, and historically they are always slightly behind in technology compared to the Geeva.
+The Kroom seem to have inferior intelligence compared to other interstellar races, and historically they are always slightly behind in technology compared to the Geeva. However, Kroom seem to have hit a technological roadblock recently. Around when they made contact with the Erader, Kroom progress reached a seemingly unnatural standstill--the opposite of what one might expect after discovering a new alien race, leading one to suspect outside interference.
 
 ## Society
 
