@@ -8,7 +8,12 @@ Overall, the Zis are an extremely advanced race, one of the most advanced in [Ga
 
 ## Technology
 
-At the high end, Zis technology may be tier 5.5, though their tier 3 tech is a more common sight.
+Zis technology varies widely on the "Tier" scale. They still have and use older equipment and ships that may rival even the age of some younger stars.
+As most of their operations do not require highly advanced combat ships they only develop new ones occasionally and focus their work on something else.
+
+One of the most prominent technologies they possess is the one that allow them to build their megastructure(or give them the confidence to).
+ 
+Unlike what one might expect of an extremely advanced race, their technologies appearance are not very otherworldly or magical in the first glace. Though, their inner working will be difficult to comprehend and mythical as any other piece of tech from a similarly advanced race.
 
 # Factions
 
