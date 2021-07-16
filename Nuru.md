@@ -5,6 +5,8 @@ The materials that makes up the shell of Nuru ships have special properties that
 
 Nuru ships usually have 3+ fold symmetry and are "grown" in a specially conditioned room. A ship can take anywhere from 1 to 7 Earth days to complete depending on size and complexity. Most component of Nuru ships are grown along with the hull thus a ship may require little to none manual outfitting after being fully "grown". Though, while they appear to be grown, the ships are not alive.  
 
+While the Nuru is mostly a pacifist race that do not want to fight and possess very little combat-oriented technologies, they have everything to quickly develop new weapons and warmachines in time of need. Though, as advanced as their weapon is, they completely lack of experience at war and will require guidance even from a less advanced race who have fought wars before(such as their neighbor, Zorcn.).
+
 ### Appearance
 The Nuru themselves have smooth glossy white bottle-shaped body (somewhat similar to blowing pins) with no legs and concealed arms. They move by hovering above the ground. Nuru symmetrical in three sides around their body, with 3 white-globular eyes with hexagonal texture surrounding their head each facing in different direction. Their arms are placed vertically along each side of their body, normally concealed seamlessly on their body, it can open from either end when required(either top most or bottom most part of the arm can act as the joint). Each arm is prehensile and can be split into smaller arms if required(SW General Grevious kind of splitting.). Nuru do not eat out through their life but are instead born with a "power core" the gives them energy and keep them alive and die when it ran out of energy.
 
