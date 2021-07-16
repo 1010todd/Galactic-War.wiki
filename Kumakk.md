@@ -2,9 +2,13 @@
 
 Kumakk is a moderately advanced race achieving partial post-scarcity economy where nearly all basic goods are manufactured by fully automated factories.
 
+## Society
+
 Kumakk are very obsessed with technology and believe it to be the gateway to improving themselves controlling their own fate. Vast majority of the Kumakk have some sort of cybernetics in them, some to extreme degree where most of their body is now machine. Those that rejects bionics also exist but few in number and are somewhat considered inferior.
 
-## Society
+Most Kumakk work either as technician who maintain the machines or scientist who develop new theories and technologies to advanced their civilization. Few may work in areas taken over by automation as luxury service or products, usually these will have ancestor working at the same job and passed on their knowledge down to their youngs.
+
+Kumakk society have very low unemployment rate with education provided for everyone until they are capable of working. Those who are capable but simply refused to work or make contribution to their society is called a "leech" and is universally hated. Unless these individual have families or find someway to contribute to the society soon they may face "forced physiological contribution"...
 
 ## Technology
 
