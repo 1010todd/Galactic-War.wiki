@@ -21,13 +21,15 @@ An interesting cultural note is that the Makerurader have always been technologi
 ## Erader Darua
 
 ## Erader Kasiva
-
+One of the most advanced Erader faction second only to Makerurader. 
+A government ruled by an emperor with absolute power above the law, though largely stable with very little internal conflict.
 ## Erader Mukube
-
+An alliance of a few nations to complete with the other faction in space race. Though, with vastly different ideology between each faction they are not the most stable and are only barely held together.
 ## Erader Narpul
-
+One of the last Erader faction to discover FTL. Occupies the northern territory of the Erader space. Shortly after colonization of the space, they were attacked by Kroom Kakaima. 
 ## Makerurader
-
+The most advanced Erader fraction. The first to reach space and discover FTL technology, considerably faster than other factions. 
+They are not on good term with most other Erader factions prior to spaceflight.
 # Storyline
 
 Currently no storylines exist for the Erader.
