@@ -8,6 +8,8 @@ Ignaggen society are split into caste-like system for various professions. An Ig
 
 Ignaggen were known to be extremely slow and cautious when exploring unknown territory. For this reason they never reached the Dels home world despite having the technology to do so for several centuries. 
 
+Ignaggen is ruled by a small group of individuals usually from a few "noble" families that have other members working within the government prior. The party however rarely select a individual outside of the government to be a member, in normal times it will be picked fro individual Ignaggen that rose through the rank as they gained experience and proven their competency.
+
 ### Space exploration and colonization procedure
 
  * Scouts jumps into the system and systems surrounding it several time to collect various data about the system and what's in it.
