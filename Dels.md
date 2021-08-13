@@ -6,6 +6,18 @@ Bipedal race with tail, Dels are somewhat a close relative to marine animals. Th
 
 Most of Dels buildings are round-ish with distinct lack of sharp edges and polished or painted to obtain smooth, clean surface without texture. Dels have preference for more vibrant color.
 
+Navigation: Dels describe positions of systems relative to the core being;
+
+-core-ward(towards the galaxy core)
+
+-outward(away from galactic core)
+
+-along(along galactic rotation, i.e. clockwise)
+
+-against(against galactic rotation, i.e. counter-clockwise)
+
+Currently Dels have 3 major merchant fleets; Central, Outward, and Frontier. Central as in systems close to the Kaote capital system Vobeelee. Outward fleet are found along the rim in Dels system far from the core. Frontier covers the Dardornai space and the space midway between Vobeelee and Dardornai space. Frontier merchants tend to be heavily armed as they're constantly under attack from the Kroom Kakaima. Followed by Outward merchants that are occasionally attacked by Ufulre raids and very rarely Tehru Insker.
+
 ## Technology
 Dels have rather advanced molding and casting technologies as well as other additive manufacturing techniques such as layered material deposition. They tend to have preference for using these techniques rather than subtractive methods such as machining, though, if required they are still capable of doing so.
 
@@ -38,6 +50,14 @@ Capital: Mokugea system, Dokureda
 Full local name: Ufulre Qer.
 
 Capital: Dolmoriwakla system, Dolmorikan
+
+# Relationship with other alien
+
+Kaote and Dardornai are on friendly relation with Ignaggen, Erader Darua, and Erader Kasiva and regularly trade with them.
+
+Both Kaote and Dardornai are aware of both Kroom factions and Geeva. 
+
+Dardornai is in regular contact with Kroom Kanai. Dardornai are also talking with Geeva.
 
 # Storyline
 
