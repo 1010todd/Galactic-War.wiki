@@ -84,7 +84,7 @@ List of aliens and their factions
    * Ultaka Neurn
    * Ultaka Lvoris
    * Ultaka Alrul
-* Uoorn (WiP)
+* [Uoorn](Uoorn)
 * Vareen
 * [Wallagi](Wallagi)
 * Xessian (WiP)
