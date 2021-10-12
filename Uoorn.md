@@ -21,4 +21,5 @@ Uoorn may have sub-specie with some variation from the original, though there's 
 # Storyline
 
 Planned:
-* ?
+* Geeva expansion, Uoorn-Geeva war.
+* Gargoor'an-Uoorn War
