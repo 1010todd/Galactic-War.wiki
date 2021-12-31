@@ -16,10 +16,13 @@ While Uoorn can communicate telepathically they are known to have range limitati
 
 ## Technology
 
+Uoorn are often found using physical, chemical or plasma(unimplemented) weapons. They utilize unrecognized Anti-gravity and propulsion technology. 
+
+Uoorn FTL technology is limited to Hyperdrive.
+
 # Factions
 Uoorn may have sub-specie with some variation from the original, though there's no confirmed report of one yet.
-# Storyline
-
+# Storyline/Missions
+* Ask Uoorn about the Gargoor'an
 Planned:
-* Geeva expansion, Uoorn-Geeva war.
 * Gargoor'an-Uoorn War
