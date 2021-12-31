@@ -1,10 +1,14 @@
 # Race Details
 
-Revos is a fairly old race. An average Revos is much smaller than humans with their tallest barely 60cm tall.
+Revos is a very old race, perhaps one of the oldest in the galaxy second only to a single digit number of races. An average Revos is much smaller than humans.
 
 ## Society
 
 ## Technology
+
+Space magics.
+
+Revos can construct and destroy hyperlanes.
 
 # Factions
 
