@@ -9,6 +9,7 @@ Currently the plugin is still in development version; most of the content is not
 * New sprites for majority of the ships.
 * One sector of the galaxy (Dels-Ignaggen-Erader-Kroom-Geeva space) filled with systems and some planets.
 * A few planet descriptions.
+* Intro for a few races(Nuru, Uoorn)
 
 **What need to be done:**
 * Everything else not mentioned above... (faction/race intro, the rest of the galaxy, storyline, etc.)
