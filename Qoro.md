@@ -14,7 +14,10 @@ Constructions are done with special semi-organic nanobots they developed and are
 ## *Qoro Siogarl*
 Qoro Siogarl is a coalition of many smaller planet-state factions united in the threat of invasion by the Makau a Qoro fraction. 
 
+For this reason Qoro Siogal military and technology can vary slightly from area to area leading to several ship designs used at the same time in different locations.(More ships to be implemented)
+
 Technology:
+
 Qoro Siogarl is slightly less advanced than Makau a Qoro. They usually prefer tougher hull instead of more advanced shields and do not have beam weapon technology.
 
 ## Storyline
