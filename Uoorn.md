@@ -24,5 +24,6 @@ Uoorn FTL technology is limited to Hyperdrive.
 Uoorn may have sub-specie with some variation from the original, though there's no confirmed report of one yet.
 # Storyline/Missions
 * Ask Uoorn about the Gargoor'an
+
 Planned:
 * Gargoor'an-Uoorn War
