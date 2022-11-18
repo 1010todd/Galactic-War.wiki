@@ -28,3 +28,6 @@ The physical form of the Ultaka varies. They can develop new form to use pretty 
 ## Society
 
 ## Technology
+
+Technologies used by the Ultaka can vary widely depending on the factions but most consistent is their exceptionally powerful weapons. Most Ultaka warships are rather a glass cannon.
+
