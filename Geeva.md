@@ -22,4 +22,5 @@ Currently no storylines exist for this race.
 
 Planned:
 
- * War between the Kroom and the Geeva.
+ * War between the Kroom and the Geeva. (Major)
+ * Northern Expedition. (Minor?)
