@@ -20,6 +20,16 @@ Kumakk is one of the more high-tech race due to their obsession with technologie
 
 # Factions
 
+-
+
+# Relationship with other alien
+
+### Nuru
+Kumakk are on friendly terms with the Nuru and contact each other regularly to trade and exchange knowledge. 
+
+### Akralva
+Kumakk are being attacked by Akralva. The Kumakk made a few attempt at reasoning with them but failed. 
+
 # Storyline
 
 Currently no storylines exist for this race.
