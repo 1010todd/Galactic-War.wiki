@@ -1,0 +1,1 @@
+Claims to be the last survivor of their race escaping war back from their home galaxy via a jump gate they found. And have lost or forgotten many of their ancient technologies along the way resulting in many of their current technology being a new development based on what they have available.
