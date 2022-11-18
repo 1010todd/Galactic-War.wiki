@@ -14,7 +14,9 @@ Kroom are known to be extremely loyal to their superiors and willing to die if o
 
 ## Technology
 
-Kroom Kakaima combat technologies ranges around T1 possibly up to T1.3, slightly below average efficiency but also resistant to some effects used by Geeva such as ion and slowing. Kroom life have little luxury and they do not care much about it; most of their "civilian" technologies are aimed towards improving their production of warships and weapons. Tough, unlike their main rival, they rarely develop special weapons and will try to take down enemies with brute force. 
+Kroom Kakaima combat technologies ranges around T1 possibly up to T1.3, slightly below average efficiency but also resistant to some effects used by Geeva such as ion and slowing. Kroom life have little luxury and they do not care much about it; most of their "civilian" technologies are aimed towards improving their production of warships and weapons. Tuough, unlike their main rival, they rarely develop special weapons and will try to take down enemies with brute force. 
+
+Prior to current date Kroom's tech was reported to be progressing at unusual rate often always right behind the Geeva.
 
 Kroom Kanai is mostly similar to Kroom Kakaima except their production quality are usually much lower as they lack of expertise and equipment.
 
