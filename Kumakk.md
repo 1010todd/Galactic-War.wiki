@@ -16,12 +16,18 @@ Kumakk society have very low unemployment rate with education provided for every
 
 ## Technology
 
+Kumakk is one of the more high-tech race due to their obsession with technologies and being in regular contact with the more advanced Nuru. Kumakk specializes in more durable ships and systems. Most of their weapons are rather experimental and will not be the most reliable.
+
 # Factions
 
 # Storyline
 
 Currently no storylines exist for this race.
 
+In Progress:
+
+ * Akralva Incursion. (Major)
+
 Planned:
 
- * ?
+ * Expedition to Milky Way. (Minor?)
