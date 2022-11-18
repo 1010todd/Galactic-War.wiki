@@ -1,0 +1,1 @@
+Alien with feathers and wings but incapable of flying. Originates from a forest planet with low tectonic activity and scattered ruins of ancient warships.
