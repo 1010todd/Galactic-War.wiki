@@ -35,7 +35,9 @@ Homeworld: Vobeelee system, Delro
 
 ## Dels Kaote (Government 1, main gov)
 
-Full local name: Prada Kaote. Enforce laws and provide security in the main sector of the Dels space, Headquartered in Vobeelee, Dels home planet. While currently the Dels do not face much piracy as human they are very well aware of the existence of hostile alien that is probably more advanced than themselves.   
+Full local name: Prada Kaote. Enforce laws and provide security in the main sector of the Dels space, Headquartered in Vobeelee, Dels home planet. They see themselves as the centre of Dels civilization as whole, stemming from since pre-spaceflight where they were the largest government "unifying" practically all of Dels race under one banner. While currently the Dels do not face much piracy as human they are very well aware of the existence of hostile alien that is probably more advanced than themselves.
+
+Prada Kaote is officially aiding the Dardornai to fight against the Kroom occasionally providing materiel support and even entire task force on rare occasion as they guard the trade route between Dels and the Eraders. Though, due to recent events they've been sending less and less support to the Dardornai as they begins to worry about another potentially more dangerous threat.
 
 Capital: Vobeelee system, Delro
 
@@ -49,6 +51,8 @@ Capital: Mokugea system, Dokureda
 
 Full local name: Ufulre Qer.
 
+A loose coalition of multiple smaller "tribes" that were disputed to be the first to travel to other stars with their secret space program. Most of the Ufulre resides deep in the cluster of systems north of Vobeelee to avoid the Kaote enforcement. Not officially recognized by the Kaote and were more often referred to as terrorist than independent state.
+
 Capital: Dolmoriwakla system, Dolmorikan
 
 # Relationship with other alien
@@ -57,14 +61,16 @@ Kaote and Dardornai are on friendly relation with Ignaggen, Erader Darua, and Er
 
 Both Kaote and Dardornai are aware of both Kroom factions and Geeva. 
 
-Dardornai is in regular contact with Kroom Kanai. Dardornai are also talking with Geeva.
+Dardornai is in regular contact with Kroom Kanai. Dardornai are also in occasional contact with Geeva.
 
 # Storyline
 
 Currently no storylines exist for the Dels.
 
+In Progress:
+* Rise of Kroom Kakaima aggression in Dels Dardornai space. (Major)
+
 Planned:
 * Tehru Insker invasion of Dels Kaote space. (Major)
-* Rise of Kroom Kakaima aggression in Dels Dardornai space.
 * Alien cities of Dualel. (Minor)
 * Ancient Ruins of Qenor. (Minor)
